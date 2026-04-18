@@ -1,0 +1,44 @@
+name: foodie
+description: "Food Delivery App using Flutter"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Local database (SQLite)
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+
+  # HTTP (for API calls like map search)
+  http: ^1.2.1
+
+  # Free map (OpenStreetMap)
+  flutter_map: ^8.3.0
+  latlong2: ^0.9.1
+
+  # Local storage (small data like login state)
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - images/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: fonts/Poppins-SemiBold.ttf
